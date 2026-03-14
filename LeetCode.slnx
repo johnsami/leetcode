@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="FizzBuzz/FizzBuzz.csproj" />
+  <Project Path="MiddleOf TheLinkedList/MiddleOf TheLinkedList.csproj" />
+  <Project Path="NumberofStepstoReduceaNumbertoZero/NumberofStepstoReduceaNumbertoZero.csproj" />
 </Solution>
